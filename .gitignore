@@ -1,0 +1,24 @@
+# El repositorio contiene solo código y documentación.
+*.jar
+*.tar.gz
+*.zip
+*.key
+*.cer
+*.sdg
+*.req
+*.ren
+*.p12
+*.pfx
+*.pem
+*.log
+*.jks
+.env
+.env.*
+java8/
+tramites/
+session.json
+session.lock
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

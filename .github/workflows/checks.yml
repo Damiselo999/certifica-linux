@@ -1,0 +1,13 @@
+name: Comprobar lanzador
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sintaxis POSIX y pruebas sin red
+        run: |
+          sh -n certifica.sh
+          python3 -m unittest discover -s tests -v
